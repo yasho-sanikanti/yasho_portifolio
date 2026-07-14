@@ -359,7 +359,7 @@ const Certifications = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-ttext leading-tight">
-              Verified <span className="text-tsecondary">Certifications</span>
+              Certificates
             </h2>
             <p className="text-sm font-sans text-ttextMuted mt-3 max-w-2xl leading-relaxed">
               Explore the vault of {certificatesData.length} credentials earned from IBM, Microsoft, AWS, and simulations. Use the filters to view specific tracks, slide to browse cards, and click any card to inspect the full scan.

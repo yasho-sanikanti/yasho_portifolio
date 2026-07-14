@@ -261,7 +261,7 @@ const Projects = () => {
           PROJECTS
         </span>
         <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-ttext leading-tight">
-          Featured Analytics <span className="text-tsecondary">Cases</span>
+          Projects
         </h2>
       </div>
 

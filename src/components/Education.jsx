@@ -46,7 +46,7 @@ const Education = () => {
           EDUCATION
         </span>
         <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-ttext leading-tight">
-          Academic <span className="text-tsecondary">Ledger</span>
+          Education
         </h2>
       </div>
 

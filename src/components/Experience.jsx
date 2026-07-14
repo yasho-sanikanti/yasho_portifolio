@@ -64,7 +64,7 @@ const Experience = () => {
           EXPERIENCE
         </span>
         <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-ttext leading-tight">
-          Professional <span className="text-tsecondary">Timeline</span>
+          Internships Summary
         </h2>
       </div>
 

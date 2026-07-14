@@ -100,11 +100,10 @@ const About = () => {
               {/* Bio Paragraph */}
               <motion.div variants={textVariants} className="text-ttextMuted font-sans text-sm sm:text-base leading-relaxed">
                 <p>
-                  I specialize in data analysis, business intelligence, and dashboard development using{' '}
-                  <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Power BI</strong>,{' '}
-                  <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">SQL</strong>,{' '}
-                  <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Python</strong>, and{' '}
-                  <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Excel</strong>. My focus is helping organizations uncover trends, improve reporting accuracy, and make data-driven decisions through clear visual storytelling and analytical thinking.
+                  I am an <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Entry-level Data Analyst</strong> with a B.Tech in Electronics and Instrumentation and hands-on experience across <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">SQL</strong>, <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Python</strong>, <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Power BI</strong>, <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Tableau</strong>, and <strong className="text-ttext font-medium bg-tborder/20 px-1 py-0.5 rounded">Excel</strong>.
+                </p>
+                <p className="mt-3">
+                  I specialize in cleaning and analyzing large datasets, building interactive dashboards, and translating raw data into actionable business insights. With strong analytical thinking, fast learning capability, and a proactive problem-solving mindset, I seek to drive data-informed decisions in an entry-level data analytics role.
                 </p>
               </motion.div>
             </div>

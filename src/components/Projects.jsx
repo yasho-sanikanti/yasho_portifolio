@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, useMotionTemplate, useReducedMotion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Database, BarChart2, Users, Sliders } from 'lucide-react';
+import { Database, Cpu, Sliders } from 'lucide-react';
 import { ResponsiveContainer, LineChart, Line, BarChart, Bar, AreaChart, Area } from 'recharts';
 
 // Data series representing project analytics logs
@@ -15,66 +15,43 @@ const chartData2 = [
   { name: 'Apr', val: 72 }, { name: 'May', val: 89 }, { name: 'Jun', val: 95 }, 
   { name: 'Jul', val: 110 }
 ];
-const chartData3 = [
-  { name: 'Jan', val: 20 }, { name: 'Feb', val: 35 }, { name: 'Mar', val: 40 }, 
-  { name: 'Apr', val: 60 }, { name: 'May', val: 55 }, { name: 'Jun', val: 78 }, 
-  { name: 'Jul', val: 90 }
-];
 
 const projectsData = [
   {
     id: 1,
-    title: 'Data Analytics Project',
+    title: 'Zomato Restaurant Data Analysis',
     icon: Database,
-    tools: 'Python, SQL, Power BI',
-    challenge: 'Large unstructured datasets',
-    solution: 'Data cleaning, transformation, and dashboard creation',
-    impact: 'Improved data visibility and KPI tracking',
+    tools: 'SQL, Excel, Power BI, Tableau',
+    challenge: 'Cleaning noisy, unstructured data and connecting fragmented regional restaurant ratings and pricing.',
+    solution: 'Wrote advanced queries (joins, window functions, GROUP BY) in SQL and designed interactive dashboards.',
+    impact: 'Visualized restaurant performance, cuisines, and location-based customer trends to guide strategic decisions.',
     bullets: [
-      'Performed EDA using Python',
-      'Cleaned and transformed datasets',
-      'Built interactive dashboards'
+      'Cleaned restaurant datasets using SQL and Excel to uncover customer trends.',
+      'Wrote advanced SQL queries to filter, aggregate, and extract key metrics.',
+      'Built an interactive Power BI dashboard for pricing and cuisines.',
+      'Developed Tableau dashboards with filters and KPIs for data-driven decisions.'
     ],
-    tags: ['Python', 'SQL', 'Power BI'],
+    tags: ['SQL', 'Excel', 'Power BI', 'Tableau'],
     data: chartData1,
     defaultType: 'area',
     defaultColor: 'var(--color-secondary)'
   },
   {
     id: 2,
-    title: 'Sales Data Analysis Dashboard',
-    icon: BarChart2,
-    tools: 'Power BI, DAX',
-    challenge: 'Tracking sales performance efficiently',
-    solution: 'Developed dynamic dashboards',
-    impact: 'Improved visibility of revenue and growth trends',
+    title: 'Smart AI-Based Robot for Obstacle Detection',
+    icon: Cpu,
+    tools: 'Embedded C, Sensor Integration',
+    challenge: 'Processing live distance sensor feeds and executing responsive collision avoidance.',
+    solution: 'Programmed AI-based obstacle avoidance logic in Embedded C to control robot navigation.',
+    impact: 'Successfully constructed an autonomous robot with reliable real-time navigation capabilities.',
     bullets: [
-      'Revenue analysis',
-      'Regional performance tracking',
-      'Product-level KPI monitoring'
+      'Built an autonomous robot capable of real-time obstacle detection.',
+      'Programmed Embedded C to process live sensor inputs and control motors.'
     ],
-    tags: ['Power BI', 'DAX'],
+    tags: ['Embedded C', 'AI Logic', 'Sensors'],
     data: chartData2,
-    defaultType: 'bar',
-    defaultColor: 'var(--color-primary)'
-  },
-  {
-    id: 3,
-    title: 'Customer Data Analysis',
-    icon: Users,
-    tools: 'SQL, Python',
-    challenge: 'Understanding customer behavior',
-    solution: 'Segmentation and analytical reporting',
-    impact: 'Identified customer trends and patterns',
-    bullets: [
-      'SQL-based analysis',
-      'Customer segmentation',
-      'Behavior pattern identification'
-    ],
-    tags: ['SQL', 'Python'],
-    data: chartData3,
     defaultType: 'line',
-    defaultColor: 'var(--color-secondary)'
+    defaultColor: 'var(--color-primary)'
   }
 ];
 
@@ -288,9 +265,9 @@ const Projects = () => {
         </h2>
       </div>
 
-      {/* 3-Column Grid */}
+      {/* Centered 2-Column Grid */}
       <div 
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        className="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8"
         style={{ perspective: 1000 }}
       >
         {projectsData.map((project, idx) => (

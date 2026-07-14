@@ -112,7 +112,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="font-mono text-xs tracking-wider text-tprimary font-bold uppercase mb-3"
           >
-            DATA ANALYST | BUSINESS INTELLIGENCE ENTUSIAST
+            ENTRY-LEVEL DATA ANALYST
           </motion.div>
 
           {/* Name Header */}
@@ -133,9 +133,9 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.4 }}
             className="font-sans text-base sm:text-lg text-ttextMuted leading-relaxed max-w-xl mb-8 font-medium"
           >
-            Transforming Raw Data into Meaningful Business Insights. I clean anomaly loops, model relations, and construct production dashboards.
+            Entry-level Data Analyst with a B.Tech in Electronics and Instrumentation. Skilled in SQL, Python, Power BI, Tableau, and Excel, transforming raw data into actionable insights.
           </motion.p>
-
+          
           {/* CTA Buttons */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
@@ -242,7 +242,7 @@ const Hero = () => {
             {/* Circular transparent-style profile image container */}
             <div className="relative w-full h-full rounded-full overflow-hidden bg-tbg flex items-center justify-center border border-tborder/20 z-10 shadow-inner">
               <img
-                src="/profile.jpg"
+                src="/profile.png"
                 alt="Sanikanti Yashokeerthi Profile"
                 className="w-full h-full object-cover opacity-90 object-top rounded-full"
               />

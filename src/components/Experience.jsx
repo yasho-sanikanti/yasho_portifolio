@@ -9,31 +9,27 @@ const experienceData = [
     company: 'Aivariant (AI Variant)',
     dates: 'Oct 2025 – Apr 2026',
     bulletPoints: [
-      'Processed and cleaned 10,000+ records using Python and Excel',
-      'Improved data quality and reporting accuracy',
-      'Developed interactive Power BI dashboards',
-      'Monitored KPIs and business performance metrics'
+      'Cleaned and analyzed a dataset of 10,000+ records using Python (Pandas) and Excel, improving data accuracy and reducing manual reporting errors.',
+      'Built interactive Power BI dashboards to track KPIs and business metrics, enabling faster, data-driven decisions for stakeholders.'
     ]
   },
   {
     id: 2,
     role: 'Data Analytics & Visualization Job Simulation',
     company: 'Forage',
-    dates: 'May 2024',
+    dates: 'May 2024 – Jun 2024',
     bulletPoints: [
-      'Analyzed datasets and business metrics',
-      'Built dashboards for stakeholder reporting',
-      'Identified trends and performance patterns'
+      'Analyzed multiple business datasets and designed dashboards to communicate insights clearly to non-technical stakeholders.',
+      'Applied data visualization best practices to surface key trends and patterns, improving clarity of reporting.'
     ]
   },
   {
     id: 3,
-    role: 'Data Visualization – Business Insights',
+    role: 'Data Visualization Business Insights',
     company: 'Forage',
-    dates: 'May 2024',
+    dates: 'May 2024 – Jun 2024',
     bulletPoints: [
-      'Created visual reports from raw datasets',
-      'Presented insights using effective visual storytelling'
+      'Converted raw operational data into visual reports, delivering actionable business insights for decision-makers.'
     ]
   },
   {
@@ -42,8 +38,7 @@ const experienceData = [
     company: 'SmartInternz',
     dates: 'May 2023 – Jul 2023',
     bulletPoints: [
-      'Learned Salesforce workflows and CRM concepts',
-      'Worked with enterprise data-handling processes'
+      'Learned enterprise workflow design and data handling within the Salesforce CRM environment.'
     ]
   }
 ];
